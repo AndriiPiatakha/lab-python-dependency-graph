@@ -1,0 +1,15 @@
+node,out_degree
+api-gateway,3
+orders,3
+reporting,3
+auth,1
+web-app,1
+catalog,1
+mobile-app,1
+user-service,1
+inventory,1
+payments,1
+notifications,1
+bank-adapter,0
+warehouse-adapter,0
+email-adapter,0

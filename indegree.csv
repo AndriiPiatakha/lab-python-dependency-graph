@@ -1,0 +1,15 @@
+node,in_degree
+inventory,3
+api-gateway,2
+payments,2
+email-adapter,2
+orders,2
+auth,1
+notifications,1
+bank-adapter,1
+catalog,1
+user-service,1
+warehouse-adapter,1
+web-app,0
+mobile-app,0
+reporting,0
